@@ -1,0 +1,1 @@
+A strategic approach to tracking hikers, using long-range frequency, low-power transmitters to convey coordinates in real-time, and to determine when communications have seized at a base station; indicating a possible 'Help' protocol initiative.
